@@ -279,12 +279,6 @@
       margin-bottom: 80px;
     }
 
-    @media (max-width: 600px) {
-      .projects {
-        grid-template-columns: 1fr;
-      }
-    }
-
     .project-card {
       background-color: var(--card-bg);
       border: 1px solid var(--card-border);
@@ -481,6 +475,37 @@
 
     .footer-links a:hover {
       color: var(--accent);
+    }
+
+    @media (max-width: 600px) {
+      .nav-inner {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+      }
+
+      .nav-links,
+      .footer-links {
+        flex-wrap: wrap;
+        gap: 8px 16px;
+      }
+
+      .footer-links {
+        justify-content: center;
+      }
+
+      .metrics,
+      .projects {
+        grid-template-columns: minmax(0, 1fr);
+      }
+
+      .project-card {
+        padding: 24px;
+      }
+
+      .project-title {
+        overflow-wrap: anywhere;
+      }
     }
 
     /* SVG Icons */
